@@ -7,7 +7,8 @@ declare -A myarray
 myarray=([name]=rohan [age]=20 [id]=10)
 
 echo "My name is ${myarray[name]} and my age is ${myarray[age]} and my id is ${myarray[id]}"
-
+echo "${!myarray[@]}"  # Gives all keys
+echo "${myarray[@]}"   # Give all values
 #another way to declare a key value pair of an array is:-
 
 myarray[mango]="Uttar Pradesh"
